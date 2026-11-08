@@ -18,3 +18,7 @@ A RimWorld 1.6 mod by Kami Katze, forked by CheaterEater. Fork of [Kami Katze's 
 ## License
 
 GPL-3.0
+
+## Documentation
+
+Design, filtering semantics, visibility settings and save boundaries: Garden note `design-material-filter` (`garden/design/material-filter/design-material-filter.md`).
