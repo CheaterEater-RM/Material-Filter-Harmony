@@ -1,5 +1,5 @@
 <!--
-  Material Filter .csproj (SDK-style, net48)
+  Material Filter .csproj (SDK-style, net10.0)
   Fork of Kami Katze's Material Filter — rewritten for Harmony (no HugsLib).
   
   PRIVACY: No absolute paths. All machine-specific paths come from
