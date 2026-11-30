@@ -4,6 +4,7 @@
 
 using System.Collections.Generic;
 using System.Linq;
+using System.Reflection;
 using HarmonyLib;
 using RimWorld;
 using Verse;
@@ -38,7 +39,7 @@ namespace MaterialFilter
             GenerateFilterDefs();
 
             var harmony = new Harmony("com.cheatereater.materialfilter");
-            harmony.PatchAll();
+            harmony.PatchAll(Assembly.GetExecutingAssembly());
             Log.Message("[Material Filter] Harmony patches applied — "
                         + GeneratedFilterDefs.Count + " material filters registered.");
         }
